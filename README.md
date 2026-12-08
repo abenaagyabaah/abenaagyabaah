@@ -1,16 +1,12 @@
 ## Hi there 👋
 
-Aspiring backend developer. 
-<!-- I build APIs in Python and Go and care about tests and clear docs. -->
+I'm Abenaa a second-year student in Ashesi University's BSc. Computer Science. 
+I am an aspiring backend developer who is interested in cybersecurity and ethical hacking. 
 
 ## Projects
-- [pomodoro](https://github.com/abenaagyabaah/example): a small pomodoro timer in Python
+- [pomodoro-timer](https://github.com/abenaagyabaah/pomodoro-timer): a small pomodoro timer in Python
+- [price-calculator](https://github.com/abenaagyabaah/price-calculator): a simple total price calculator in Python
 
-<!--
-- [recipe-api](https://github.com/janedoe/recipe-api): REST API with auth, pagination and tests
-- [chess-engine](https://github.com/janedoe/chess-engine): a small chess engine in Rust
-- [cli-notes](https://github.com/janedoe/cli-notes): command-line notes app, published on PyPI
--->
 
 Contact: abenaagyabaah@gmail.com
 
