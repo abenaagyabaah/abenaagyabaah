@@ -1,11 +1,23 @@
-## Hi there 👋
+# Hi there 👋
 
-I'm Abenaa a second-year student in Ashesi University's BSc. Computer Science. 
-I am an aspiring backend developer who is interested in cybersecurity and ethical hacking. 
+I'm Abenaa, a soon-to-be second-year student majoring in BSc. Computer Science of Ashesi University, Ghana. <br>
 
-## Projects
+## Some things about me
+I'm highly interested in cybersecurity and ethical hacking. <br>
+    (If I could cram knowledged on this subject daily, I would!)
+APIs still feel another world to me, even as I learn them. 
+Some languages I'm currently learning: Git, GitHub CLI 
+Planned languages for learning: Java & C
+
+
+# Projects
+## Completed (some are still undergoing updates by me though)
 - [pomodoro-timer](https://github.com/abenaagyabaah/pomodoro-timer): a small pomodoro timer in Python
 - [price-calculator](https://github.com/abenaagyabaah/price-calculator): a simple total price calculator in Python
+
+## Currently Working On
+- [country-capital-quiz]: a fun game about guessing country capitals (with differed difficulty tiers!) in Python
+- [password-generator]: a program that generates random passwords for a user based on their choices
 
 
 Contact: abenaagyabaah@gmail.com
