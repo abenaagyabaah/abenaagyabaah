@@ -26,12 +26,13 @@ Currently majoring in BSc. Computer Science at Ashesi University, Ghana. <br>
 
 How to reach me: <br>
 Email: abenaagyabaah@gmail.com <br>
-LinkedIn: 
+LinkedIn: [Abenaa Cheremeh - LinkedIn](https://www.linkedin.com/in/abenaa-ameyaw-cheremeh/)
 
+
+<!--
 
 - Unicode symbols: | ▸ | ▹ | ▪ | ▫ | › | ✦ |
 
-<!--
 **abenaagyabaah/abenaagyabaah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
